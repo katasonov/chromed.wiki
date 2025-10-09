@@ -3,6 +3,9 @@
 Welcome to the **ChromEd** user guide!  
 ChromEd is a fast, multi-tab text and code editor for Chrome, with Google Drive integration.
 
+<img width="978" height="539" alt="image" src="https://github.com/user-attachments/assets/7ff1be0e-72c9-49a3-8f6f-feb2c6b73cfd" />
+
+
 ---
 
 ## 📖 Contents
